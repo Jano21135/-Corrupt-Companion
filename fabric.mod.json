@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "corrupt-companion",
+  "version": "1.0.0",
+  "name": "Corrupt Companio",
+  "description": "Companion addon with Activity 2.0 base detection.",
+  "authors": [
+    "dooms"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.companion.CompanionAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "*",
+    "meteor-client": "*"
+  }
+}
